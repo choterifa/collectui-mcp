@@ -12,7 +12,8 @@
     "prepare": "tsc",
     "start": "node dist/index.js",
     "dev": "tsc --watch",
-    "test": "node dist/test.js"
+    "test": "node dist/test.js",
+    "preinstall": "npx only-allow pnpm"
   },
   "files": [
     "dist"
@@ -35,5 +36,6 @@
   "devDependencies": {
     "@types/node": "^22.13.9",
     "typescript": "^5.8.2"
-  }
+  },
+  "packageManager": "pnpm@12.4.2"
 }
